@@ -36,7 +36,7 @@ The design was verified using a testbench (`tb_vending_machine.v`) covering:
 3.  **Cancel & Refund:** Verified `refund` outputs `2'b01` from `s5` and `2'b10` from `s10`, immediately returning the FSM to `s0`.
 
 ### Simulation Waveform
-[Simulation Waveform](<img width="1356" height="404" alt="Screenshot 2026-12-12 225717" src="https://github.com/user-attachments/assets/d697810c-6f43-4705-b631-70e4545e3d73" />)
+![Simulation Waveform](<img width="1356" height="404" alt="Screenshot 2026-12-12 225717" src="https://github.com/user-attachments/assets/d697810c-6f43-4705-b631-70e4545e3d73" />)
 
 ## Files in Repository
 *   `vending_machine.v` – Synthesizable RTL design module
