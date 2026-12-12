@@ -36,7 +36,7 @@ The design was verified using a testbench (`tb_vending_machine.v`) covering:
 3.  **Cancel & Refund:** Verified `refund` outputs `2'b01` from `s5` and `2'b10` from `s10`, immediately returning the FSM to `s0`.
 
 ### Simulation Waveform
-![Simulation Waveform](<img width="1356" height="404" alt="waveform jpg" src="https://github.com/user-attachments/assets/f912964c-3bb0-4f7f-b1b9-599503f3e14e" />
+!(<img width="1356" height="404" alt="waveform jpg" src="https://github.com/user-attachments/assets/f912964c-3bb0-4f7f-b1b9-599503f3e14e" />
 >
 )
 
